@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://www.open-epg.com/files/turkey1.xml" url-tvg="https://epg.pw/xmltv/epg_TR.xml.gz"
+#EXTM3U x-tvg-url="https://www.open-epg.com/files/turkey1.xml.gz" url-tvg="https://iptv-epg.org"
 #EXTINF:-1 tvg-id="TRT 1.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/trt-1-tr.png" group-title="Ulusal",TRT 1 (1080p)
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ATV.tr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/turkey/atv-tr.png" group-title="Ulusal",ATV (1080p)
