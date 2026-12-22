@@ -324,3 +324,235 @@ http://canli.tvden.com.tr/hls/live.m3u8
 https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8
 #EXTINF:-1 tvg-chno="254" tvg-id="Van65TV.tr@SD" tvg-logo="https://van65tv.com/assets/images/logo/logo.png" group-title="Yerel",Van 65 TV (720p)
 https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
+
+# --- RADYOLAR ---
+#EXTINF:-1 tvg-chno="300" radio="true" tvg-logo="https://www.radyodinle.one/img/205x205/igdir-fm.jpg" group-title="Radyo",(93.0) IGDIR FM
+https://yayin.yayindakiler.com:4158/;
+#EXTINF:-1 tvg-chno="301" radio="true" tvg-logo="http://hatayradyosu.com/resgenel/radyo/tempo.png" group-title="Radyo",101.4 HATAY TEMPO FM
+https://sslyayin.netyayin.net:1215/stream
+#EXTINF:-1 tvg-chno="302" radio="true" tvg-logo="https://onlineradio.com.tr/images/50_radio.png" group-title="Radyo",90'lar Türkçe Pop
+https://moondigitalmaster.radyotvonline.net/90lar/playlist.m3u8
+#EXTINF:-1 tvg-chno="303" radio="true" tvg-logo="" group-title="Radyo",A Haber Radyo
+https://trkvz-radyolar.ercdn.net/ahaberradyo/playlist.m3u8
+#EXTINF:-1 tvg-chno="304" radio="true" tvg-logo="" group-title="Radyo",A Spor Radyo
+https://trkvz-radyolar.ercdn.net/asporradyo/playlist.m3u8
+#EXTINF:-1 tvg-chno="305" radio="true" tvg-logo="" group-title="Radyo",Akra FM
+https://d3r5bwwuab2v60.cloudfront.net/akracanli2/_definst_/livestream_aac/playlist.m3u8
+#EXTINF:-1 tvg-chno="306" radio="true" tvg-logo="https://www.alemfm.com/assets/img/alemfm-apple-touch-icon.png" group-title="Radyo",Alem FM
+https://turkmedya.radyotvonline.net/alemfmaac
+#EXTINF:-1 tvg-chno="307" radio="true" tvg-logo="" group-title="Radyo",Altın Şarkılar
+http://37.247.98.8/stream/25/;
+#EXTINF:-1 tvg-chno="308" radio="true" tvg-logo="" group-title="Radyo",Ankara Havaları
+http://37.247.98.8/stream/30/;
+#EXTINF:-1 tvg-chno="309" radio="true" tvg-logo="https://www.apacikradyo.com.tr/themes/custom/acikradyo/assets/img/favicon.png" group-title="Radyo",Apacik Radyo
+http://stream.34bit.net/ar.aac
+#EXTINF:-1 tvg-chno="310" radio="true" tvg-logo="" group-title="Radyo",Arabesk FM
+http://yayin.arabeskfm.biz:8042/
+#EXTINF:-1 tvg-chno="311" radio="true" tvg-logo="" group-title="Radyo",Avrasya Türk Radyo
+https://sslyayin.netyayin.net:10909/
+#EXTINF:-1 tvg-chno="312" radio="true" tvg-logo="http://canlikurtceradyodinle.com/favicon.ico" group-title="Radyo",Azadi FM
+https://amed.ozelip.com/8040/;
+#EXTINF:-1 tvg-chno="313" radio="true" tvg-logo="https://acikkiyi.com/apple-touch-icon.png" group-title="Radyo",Açık Kıyı | Open Shore
+https://a2.asurahosting.com:6130/radio.mp3
+#EXTINF:-1 tvg-chno="314" radio="true" tvg-logo="https://www.radyoreklamankara.com/wp-content/uploads/2016/05/aşk-fm-300x300.png" group-title="Radyo",Aşk FM
+http://yayin.asymedya.com:8020/;
+#EXTINF:-1 tvg-chno="315" radio="true" tvg-logo="https://www.babaradyo.com/wp-content/uploads/2025/01/cropped-baba-radyo-23-180x180.png" group-title="Radyo",Baba Radyo
+http://officialbabaradyo.radyotvonline.net/babaofficial
+#EXTINF:-1 tvg-chno="316" radio="true" tvg-logo="" group-title="Radyo",Bayram FM
+https://sslyayin.netyayin.net/3442/stream
+#EXTINF:-1 tvg-chno="317" radio="true" tvg-logo="https://www.bestfm.com.tr/wp-content/uploads/2024/12/LOGOWHITE-2-1.png" group-title="Radyo",Best FM
+https://ssldyg.radyotvonline.com/best/bestfm.stream/playlist.m3u8
+#EXTINF:-1 tvg-chno="318" radio="true" tvg-logo="" group-title="Radyo",Can Radyo
+http://yayin1.yayindakiler.com:3124/;
+#EXTINF:-1 tvg-chno="319" radio="true" tvg-logo="https://www.damarturkfm.com/favicon.ico" group-title="Radyo",Damar Türk FM
+https://live.radyositesihazir.com:10997/;
+#EXTINF:-1 tvg-chno="320" radio="true" tvg-logo="https://images.keepone.net/1376-2022-10-17.png" group-title="Radyo",Damarın Merkezi FM
+http://canli.arabeskinmerkezi.com:9180/stream
+#EXTINF:-1 tvg-chno="321" radio="true" tvg-logo="https://cdn-profiles.tunein.com/s345234/images/logoq.png" group-title="Radyo",Deva FM Oyun Havası
+https://radyo.radyoimza.com/8034/stream
+#EXTINF:-1 tvg-chno="322" radio="true" tvg-logo="https://www.dinamo.fm/favicons/dinamo-caffe-favicon.jpg" group-title="Radyo",dinamo.fm caffe
+http://channels.dinamo.fm/caffe-mp3
+#EXTINF:-1 tvg-chno="323" radio="true" tvg-logo="https://www.dinamo.fm/favicons/dinamo-disco-favicon.jpg" group-title="Radyo",dinamo.fm discotheque
+http://channels.dinamo.fm/discotheque-mp3
+#EXTINF:-1 tvg-chno="324" radio="true" tvg-logo="https://www.dinamo.fm/favicons/dinamo-locodyno-favicon.jpg" group-title="Radyo",dinamo.fm locodyno
+http://channels.dinamo.fm/locodyno-mp3
+#EXTINF:-1 tvg-chno="325" radio="true" tvg-logo="https://www.dinamo.fm/favicons/dinamo-sleep-favicon.jpg" group-title="Radyo",dinamo.fm sleep
+http://channels.dinamo.fm/sleep-mp3
+#EXTINF:-1 tvg-chno="326" radio="true" tvg-logo="https://www.dinamo.fm/favicons/dinamo-smog-favicon.jpg" group-title="Radyo",dinamo.fm smog
+http://channels.dinamo.fm/smog-mp3
+#EXTINF:-1 tvg-chno="327" radio="true" tvg-logo="" group-title="Radyo",Diyanet Kur'an Radyo
+https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3c14192aa92.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="328" radio="true" tvg-logo="" group-title="Radyo",Efsane 4'lü Turkey
+https://moondigitalmaster.radyotvonline.net/efsane4lu/playlist.m3u8
+#EXTINF:-1 tvg-chno="329" radio="true" tvg-logo="" group-title="Radyo",Ege Havaları
+https://moondigitalmaster.radyotvonline.net/egehavalari/playlist.m3u8
+#EXTINF:-1 tvg-chno="330" radio="true" tvg-logo="" group-title="Radyo",Erzincan Cem Radyo
+https://erzincan.80.yayin.com.tr/stream
+#EXTINF:-1 tvg-chno="331" radio="true" tvg-logo="" group-title="Radyo",Fenomen Karışık
+https://live.radyofenomen.com/fenomenkarisik/abr/fenomenkarisik/128/chunks.m3u8
+#EXTINF:-1 tvg-chno="332" radio="true" tvg-logo="" group-title="Radyo",Fenomen Pop
+https://live.radyofenomen.com/fenomenpop/abr/fenomenpop/128/chunks.m3u8
+#EXTINF:-1 tvg-chno="333" radio="true" tvg-logo="" group-title="Radyo",Fenomen Türk
+https://live.radyofenomen.com/fenomenturk/abr/fenomenturk/256/chunks.m3u8
+#EXTINF:-1 tvg-chno="334" radio="true" tvg-logo="" group-title="Radyo",Genç Kral FM
+https://anadolu.liderhost.com.tr:10853/;
+#EXTINF:-1 tvg-chno="335" radio="true" tvg-logo="https://www.gimsa.com.tr/images/apple-touch-icon.png" group-title="Radyo",GİMSA Radyo
+http://yayin1.canliyayin.org:9482/stream
+#EXTINF:-1 tvg-chno="336" radio="true" tvg-logo="https://gurbetcifm.com/panel/uploads/reference_v/555x343/gurbetci-logo.jpg" group-title="Radyo",Gurbetçi FM
+https://live.radyositesihazir.com/8062/stream
+#EXTINF:-1 tvg-chno="337" radio="true" tvg-logo="" group-title="Radyo",Gözyaşı FM
+http://yayin1.canliyayin.org:8700/;*.mp3
+#EXTINF:-1 tvg-chno="338" radio="true" tvg-logo="" group-title="Radyo",Halk Radyo
+https://anadolu.liderhost.com.tr:10876/;
+#EXTINF:-1 tvg-chno="339" radio="true" tvg-logo="" group-title="Radyo",Havin FM
+http://yayin6.radyohizmeti.com:7050/;stream.mp3
+#EXTINF:-1 tvg-chno="340" radio="true" tvg-logo="" group-title="Radyo",Hayatmix
+https://hayatmix.yayin.com.tr/mp3
+#EXTINF:-1 tvg-chno="341" radio="true" tvg-logo="https://heartfm.com.tr/img/logo-dark.png" group-title="Radyo",Heart FM Türkiye
+https://live.heartfm.com.tr/listen/heart_fm/128.aac
+#EXTINF:-1 tvg-chno="342" radio="true" tvg-logo="http://www.heyradyo.com/assets/favicon.png" group-title="Radyo",Hey Radyo
+https://usa4.fastcast4u.com/proxy/radyoizmirfm/mp3stream128
+#EXTINF:-1 tvg-chno="343" radio="true" tvg-logo="" group-title="Radyo",Houseland Turkey
+https://moondigitaledge.radyotvonline.net/houseland/playlist.m3u8
+#EXTINF:-1 tvg-chno="344" radio="true" tvg-logo="https://www.imbatfm.com/wp-content/uploads/2021/04/imbat-fm-logo.png" group-title="Radyo",İmbat FM
+https://radyo.medyahost.com.tr/8034/stream
+#EXTINF:-1 tvg-chno="345" radio="true" tvg-logo="" group-title="Radyo",Joy FM
+http://21633.live.streamtheworld.com/JOY_FM128AAC.aac
+#EXTINF:-1 tvg-chno="346" radio="true" tvg-logo="" group-title="Radyo",JoyTürk FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/JOY_TURK_ITUNES.mp3
+#EXTINF:-1 tvg-chno="347" radio="true" tvg-logo="" group-title="Radyo",Kafa Radyo
+https://moondigitalmaster.radyotvonline.net/kafaradyo/playlist.m3u8
+#EXTINF:-1 tvg-chno="348" radio="true" tvg-logo="https://kalpfm.com/favicon.ico" group-title="Radyo",Kalp FM
+https://yayin.kalpfm.com:8080/
+#EXTINF:-1 tvg-chno="349" radio="true" tvg-logo="https://static.wixstatic.com/media/9477e9_88c8630d8926464eac285c1df9d8ce54~mv2.png/v1/fill/w_350,h_350,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/karadeniz-fm-logopng.png" group-title="Radyo",Karadeniz FM
+https://moondigitaledge.radyotvonline.net/karadenizfm/playlist.m3u8
+#EXTINF:-1 tvg-chno="350" radio="true" tvg-logo="https://kissapp.com.tr/content/files/IIMG_BE9E7FDE-27B7-466A-BE72-C344A3DCCD4C.jpg" group-title="Radyo",Kiss Türk
+https://kiss.radyotvonline.net/kissturk
+#EXTINF:-1 tvg-chno="351" radio="true" tvg-logo="https://www.kralmuzik.com.tr/app/themes/kral/assets/images/kralmuzik_logo.png?v=2" group-title="Radyo",Kral FM
+https://dygedge2.radyotvonline.net/kralfm/playlist.m3u8
+#EXTINF:-1 tvg-chno="352" radio="true" tvg-logo="" group-title="Radyo",Kral Pop Radyo
+https://ssldyg.radyotvonline.com/smil/smil:kralpop.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="353" radio="true" tvg-logo="" group-title="Radyo",Kral Türk FM
+https://live.radyositesihazir.com/8032/stream
+#EXTINF:-1 tvg-chno="354" radio="true" tvg-logo="" group-title="Radyo",Lalegül FM
+https://icecast.netmedya.net/lalegulfm
+#EXTINF:-1 tvg-chno="355" radio="true" tvg-logo="" group-title="Radyo",Lokum FM
+http://37.247.98.9/stream/493/?/;stream.mp3
+#EXTINF:-1 tvg-chno="356" radio="true" tvg-logo="https://yachtmarinfm.com/wp-content/uploads/elementor/thumbs/WhatsApp-Image-2022-02-26-at-14.11.18-pl4tp6qywz7hdsxhy7kpb532z22picod7hg3kfy7ag.jpeg" group-title="Radyo",Marmaris Yacht Marin FM
+https://radio.guventechnology.com:7003//stream/radyomarin
+#EXTINF:-1 tvg-chno="357" radio="true" tvg-logo="https://metrofm.com.tr/favicon.ico" group-title="Radyo",Metro FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/METRO_FM_SC
+#EXTINF:-1 tvg-chno="358" radio="true" tvg-logo="http://www.ntvradyo.com.tr/favicon.ico" group-title="Radyo",NTV Radyo
+http://46.20.3.207/listen.pls
+#EXTINF:-1 tvg-chno="359" radio="true" tvg-logo="https://ik.imagekit.io/eywz9hvpg/pal/media/site_settings/favicon.ico" group-title="Radyo",Pal Nostalji
+https://moondigitalmaster.radyotvonline.net/palnostalji/playlist.m3u8
+#EXTINF:-1 tvg-chno="360" radio="true" tvg-logo="" group-title="Radyo",Park FM
+http://yayin.netradyom.com:8050/PARKFM/
+#EXTINF:-1 tvg-chno="361" radio="true" tvg-logo="" group-title="Radyo",POP 90
+http://23613.live.streamtheworld.com/POP90AAC_SC
+#EXTINF:-1 tvg-chno="362" radio="true" tvg-logo="" group-title="Radyo",Power Dance
+https://listen.powerapp.com.tr/powerdance/mpeg/icecast.audio
+#EXTINF:-1 tvg-chno="363" radio="true" tvg-logo="" group-title="Radyo",Power FM
+https://live.powerapp.com.tr/powerfmadver/mpeg/icecast.audio
+#EXTINF:-1 tvg-chno="364" radio="true" tvg-logo="https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817" group-title="Radyo",Power Pop
+https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8
+#EXTINF:-1 tvg-chno="365" radio="true" tvg-logo="" group-title="Radyo",PowerTürk Dans
+https://listen.powerapp.com.tr/powerturkdans/abr/powerturkdans/128/playlist.m3u8
+#EXTINF:-1 tvg-chno="366" radio="true" tvg-logo="" group-title="Radyo",PowerTürk FM
+https://live.powerapp.com.tr/powerturk/abr/powerturk/128/playlist.m3u8
+#EXTINF:-1 tvg-chno="367" radio="true" tvg-logo="https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=843" group-title="Radyo",PowerTürk R&B Hip Hop
+https://listen.powerapp.com.tr/powerrbhiphop/abr/playlist.m3u8
+#EXTINF:-1 tvg-chno="368" radio="true" tvg-logo="" group-title="Radyo",PowerTürk Slow
+https://listen.powerapp.com.tr/powerturkslow/mpeg/icecast.audio
+#EXTINF:-1 tvg-chno="369" radio="true" tvg-logo="https://radioantalya.com/favicon.ico" group-title="Radyo",Radio Antalya
+https://my.radiolize.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-chno="370" radio="true" tvg-logo="" group-title="Radyo",Radio Ava Türkiye
+http://play.markaradyo.com:8002/stream
+#EXTINF:-1 tvg-chno="371" radio="true" tvg-logo="https://ui-avatars.com/api/?name=Radio+Clubbin&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Radyo",Radio Clubbin
+https://radioclu.80.yayin.com.tr/stream.nsv
+#EXTINF:-1 tvg-chno="372" radio="true" tvg-logo="https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-jazz.png" group-title="Radyo",RadioTEDU Jazz FLAC
+https://stream.radiotedu.com/cazz-flac
+#EXTINF:-1 tvg-chno="373" radio="true" tvg-logo="" group-title="Radyo",Radyo 45'lik
+https://stream.radyo45lik.com:4545/
+#EXTINF:-1 tvg-chno="374" radio="true" tvg-logo="https://cdn.kanal7.com/radyo7//application/assets/home/common/images/apple-touch-icon-114x114.png" group-title="Radyo",Radyo 7
+http://46.20.3.250/;stream
+#EXTINF:-1 tvg-chno="375" radio="true" tvg-logo="" group-title="Radyo",Radyo 7 Türkü
+https://moondigitaledge2.radyotvonline.net/radyo7turku/playlist.m3u8
+#EXTINF:-1 tvg-chno="376" radio="true" tvg-logo="https://radyoalaturka.com.tr/site/assets/img/alaturkaLogo.png" group-title="Radyo",Radyo Alaturka
+https://yayin.jumboserver.net:9100/stream
+#EXTINF:-1 tvg-chno="377" radio="true" tvg-logo="" group-title="Radyo",Radyo Alevi Canlar
+https://alevifm.80.yayin.com.tr/
+#EXTINF:-1 tvg-chno="378" radio="true" tvg-logo="" group-title="Radyo",Radyo Ekin
+http://yayin.turkhosted.com:6006/
+#EXTINF:-1 tvg-chno="379" radio="true" tvg-logo="" group-title="Radyo",Radyo Eksen 96.2
+http://eksenwmp.radyotvonline.com/;stream.mp3
+#EXTINF:-1 tvg-chno="380" radio="true" tvg-logo="" group-title="Radyo",Radyo Fenomen
+https://live.radyofenomen.com/fenomen/128/icecast.audio
+#EXTINF:-1 tvg-chno="381" radio="true" tvg-logo="https://cdn.radyofenomen.com/artwork/logo20.png" group-title="Radyo",Radyo Fenomen Clubbin
+https://live.radyofenomen.com/fenomenclubbin/128/icecast.audio
+#EXTINF:-1 tvg-chno="382" radio="true" tvg-logo="" group-title="Radyo",Radyo Gol
+https://edge1.radyotvonline.net/shoutcast/play/radyogol
+#EXTINF:-1 tvg-chno="383" radio="true" tvg-logo="" group-title="Radyo",Radyo İlahi
+https://anadolu.liderhost.com.tr:10994/;
+#EXTINF:-1 tvg-chno="384" radio="true" tvg-logo="https://radyokaradeniz.com/uploads/settings/logo_69fcfb84e4cd6.png" group-title="Radyo",Radyo Karadeniz
+https://radyomar.80.yayin.com.tr/;
+#EXTINF:-1 tvg-chno="385" radio="true" tvg-logo="" group-title="Radyo",Radyo Mezopotamya
+https://anadolu.liderhost.com.tr/9404/stream
+#EXTINF:-1 tvg-chno="386" radio="true" tvg-logo="" group-title="Radyo",Radyo Seymen
+https://yayin.radyoseymen.com.tr:1070/stream
+#EXTINF:-1 tvg-chno="387" radio="true" tvg-logo="" group-title="Radyo",Radyo Spor
+http://46.20.4.5:8170/
+#EXTINF:-1 tvg-chno="388" radio="true" tvg-logo="https://cdn.img.anlatilaninotesi.com.tr/i/favicon/favicon-192x192.png" group-title="Radyo",Radyo Sputnik
+https://icecast-rian.cdnvideo.ru/voicestm
+#EXTINF:-1 tvg-chno="389" radio="true" tvg-logo="" group-title="Radyo",Radyo Turkuvaz
+https://trkvz-radyolar.ercdn.net/radyoturkuvaz/playlist.m3u8
+#EXTINF:-1 tvg-chno="390" radio="true" tvg-logo="" group-title="Radyo",Radyo Voyage
+http://voyagewmp.radyotvonline.com/;stream.mp3
+#EXTINF:-1 tvg-chno="391" radio="true" tvg-logo="" group-title="Radyo",Radyo Şiran
+https://live.radyositesihazir.com/8078/stream
+#EXTINF:-1 tvg-chno="392" radio="true" tvg-logo="" group-title="Radyo",Ribat FM
+http://yayin1.canliyayin.org:7010/;*.mp3
+#EXTINF:-1 tvg-chno="393" radio="true" tvg-logo="" group-title="Radyo",RS FM
+http://nfw.video.ria.ru/flv/audio.aspx?ID=99244423&type=mp3
+#EXTINF:-1 tvg-chno="394" radio="true" tvg-logo="https://i.showradyo.com.tr/2/96/96/images/2025/07/28/show-radyo-logo-siyah-kare-1080x1080-3FlYmzPm.jpg" group-title="Radyo",Show Radyo
+http://showradyo.radyotvonline.net/showradyoaac/
+#EXTINF:-1 tvg-chno="395" radio="true" tvg-logo="https://www.slowturk.com.tr/images/android-icon-192x192.png" group-title="Radyo",SlowTürk
+https://stream.radyotvonline.net/hls/play/slowturk.m3u8
+#EXTINF:-1 tvg-chno="396" radio="true" tvg-logo="https://superfm.com.tr/favicon.ico" group-title="Radyo",Süper FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER_FM_SC
+#EXTINF:-1 tvg-chno="397" radio="true" tvg-logo="" group-title="Radyo",Süper 2 FM
+https://playerservices.streamtheworld.com/api/livestream-redirect/SUPER2_SC.mp3
+#EXTINF:-1 tvg-chno="398" radio="true" tvg-logo="https://www.superfmradyo.com.tr/img/logo.png" group-title="Radyo",Süper FM 99.9
+https://yayin.superfmradyo.com.tr/superfm/stream
+#EXTINF:-1 tvg-chno="399" radio="true" tvg-logo="" group-title="Radyo",TGRT FM
+https://icecasttgrt.ihlasdigitalassets.com/tgrtfm
+#EXTINF:-1 tvg-chno="400" radio="true" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS26l-9JbeXAZk9az8cBWQ6XUCOvUki-hZQaTVV0BRfvw&s=10" group-title="Radyo",TRT FM
+https://trt.radyotvonline.net/trtfm
+#EXTINF:-1 tvg-chno="401" radio="true" tvg-logo="https://cdn-i.pr.trt.com.tr/trtdinle//w768/q70/12467465.jpeg" group-title="Radyo",TRT Nağme
+https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-chno="402" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/27/TRT_Radyo_1_logo.svg/revision/latest/scale-to-width-down/300?cb=20211026160210" group-title="Radyo",TRT Radyo 1
+https://trt.radyotvonline.net/trt1
+#EXTINF:-1 tvg-chno="403" radio="true" tvg-logo="" group-title="Radyo",TRT Radyo Arabi
+https://radio-trtarabi.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-chno="404" radio="true" tvg-logo="https://cdn-i.pr.trt.com.tr/trtdinle//w410/h315/q70/12530424_0-0-2048-1536.jpeg" group-title="Radyo",TRT Radyo Haber
+https://radio-trtradyohaber.live.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-chno="405" radio="true" tvg-logo="https://trtkurdi.com.tr/favicon.ico" group-title="Radyo",TRT Radyo Kurdî
+https://radio-trtradyo6.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-chno="406" radio="true" tvg-logo="" group-title="Radyo",TRT Türkü
+https://rd-trtturku.medya.trt.com.tr/master_128.m3u8
+#EXTINF:-1 tvg-chno="407" radio="true" tvg-logo="https://cdn-i.pr.trt.com.tr/trtdinle//w360/q70/12467462.jpeg" group-title="Radyo",TRT Radyo 3
+http://rd-trtradyo3.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-chno="408" radio="true" tvg-logo="" group-title="Radyo",Turkuaz Anadolu
+https://trkvz-radyolar.ercdn.net/turkuvazanadolu/playlist.m3u8
+#EXTINF:-1 tvg-chno="409" radio="true" tvg-logo="https://turkrockfm.com/wp-content/uploads/2023/01/turkrockfm-small-logo.png" group-title="Radyo",Türk Rock FM
+https://yayin5.radyohizmeti.com/8090/stream;
+#EXTINF:-1 tvg-chno="410" radio="true" tvg-logo="" group-title="Radyo",Türkiyem FM
+https://server7.streamserver24.com/proxy/turkiyemfm?mp=/stream
+#EXTINF:-1 tvg-chno="411" radio="true" tvg-logo="" group-title="Radyo",Türkülerle Türkiye
+http://37.247.98.8/stream/22/;
+#EXTINF:-1 tvg-chno="412" radio="true" tvg-logo="https://turkuradyo.net/wp-content/themes/TurkuRadyo/images/logo.png" group-title="Radyo",TürküRadyo
+https://yayin.turkhosted.com/4591/stream
+#EXTINF:-1 tvg-chno="413" radio="true" tvg-logo="https://i.tmgrup.com.tr/vavradyo/site/v2/c/i/apple-touch-icon-new-120x120.png" group-title="Radyo",Vav Radyo
+https://trkvz-radyolar.ercdn.net/radyovav/playlist.m3u8
+#EXTINF:-1 tvg-chno="414" radio="true" tvg-logo="https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png" group-title="Radyo",Virgin Radio Türkiye
+https://playerservices.streamtheworld.com/api/livestream-redirect/VIRGIN_RADIO_ITUNES.mp3
